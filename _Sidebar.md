@@ -1,3 +1,3 @@
-### test
+### FAQ
 
-2234
+https://github.com/cweijan/vscode-database-client/wiki/Login-to-VS-Code-failed
