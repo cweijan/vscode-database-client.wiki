@@ -1,5 +1,3 @@
-# Logging in with Github fails for VS Code
-
 Hello, if you are receiving the following message, it is likely because you are using **Visual Studio Code Remote**.
 
 ![Try login in vscode / Login in vscode fail!](https://user-images.githubusercontent.com/22123705/162588867-56f3aa0c-c8cb-4ecc-86b8-d81a6693de6b.png)
