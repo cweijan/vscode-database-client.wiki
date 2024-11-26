@@ -8,6 +8,6 @@ Database Client provides two sync methods:
 
 ## Data encryption
 
-For manual sync, you can configure a file as the sync key (usually a private key). The Database Client will use this file for AES encryption during sync.
+For manual sync, you can configure a file as the sync key (usually a private key). The Database Client will use this file for AES encryption during sync, this will improve the security of your cloud synced data.
 
-<img width="423" alt="image" src="https://github.com/user-attachments/assets/aa39b872-cb45-483b-9f00-8dfb4d1f815c">
+<img width="417" alt="image" src="https://github.com/user-attachments/assets/c4422259-c4d5-4118-8078-366b930e3728">
