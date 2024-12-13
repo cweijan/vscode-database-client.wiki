@@ -1,4 +1,4 @@
-# Wiki
+# Database Client
 
 Welcome to the Database Client Wiki. Please refer to the sidebar (on the right) for Documentation.
 
