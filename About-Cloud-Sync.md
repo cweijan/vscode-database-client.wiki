@@ -2,7 +2,7 @@
 
 Database Client provides two sync methods:
 1. Auto Sync (**Free**): When enabled, data will be automatically sync through the VS Code sync service.
-2. Manual (**Premium License**): Through the sync service of Database Client, in addition to the connection configuration, it also includes the query file created by the database connection (usually a SQL file).
+2. Manual (**Premium License**): Through the sync service of Database Client, in addition to the connection configuration, it also **includes the query file** created by the database connection (usually a SQL file).
 
 <img width="422" alt="image" src="https://github.com/user-attachments/assets/c8aa7d38-a1fc-4fcb-a5cd-3a62dbe39825">
 
